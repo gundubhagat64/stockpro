@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 import {
   LineChart,
-  Github,
-  Linkedin,
+  GitHub,
+  LinkedinIcon,
   Mail,
   ArrowUp,
 } from "lucide-react";
