@@ -1,16 +1,140 @@
-# React + Vite
+# 📈 StockPro – AI Powered Stock Market Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+StockPro is a modern stock market dashboard built using React, Tailwind CSS, Supabase, and Finnhub API. It provides live stock prices, market insights, portfolio management, watchlists, and financial news through a clean and responsive interface.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://stockpro-ten.vercel.app
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+(Add screenshots here)
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## ✨ Features
+
+- 📊 Live Stock Market Dashboard
+- 📈 Interactive Stock Charts
+- ⭐ Watchlist Management
+- 💼 Portfolio Tracking
+- 📰 Latest Financial News
+- 📱 Fully Responsive UI
+- 🔐 Authentication Ready
+- ⚡ Fast Performance with Vite
+- 🎨 Modern Glassmorphism Design
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+
+### Backend / Database
+- Supabase
+
+### APIs
+- Finnhub API
+
+### Charts
+- Chart.js
+- React ChartJS 2
+
+### Deployment
+- Vercel
+
+---
+
+## 📂 Project Structure
+
+```
+client/
+│── src/
+│   ├── components/
+│   ├── pages/
+│   ├── layouts/
+│   ├── services/
+│   ├── assets/
+│   └── App.jsx
+│
+├── public/
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/gundubhagat64/stockpro.git
+```
+
+Go to project
+
+```bash
+cd stockpro/client
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start development server
+
+```bash
+npm run dev
+```
+
+Build project
+
+```bash
+npm run build
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file.
+
+```env
+VITE_SUPABASE_URL=YOUR_SUPABASE_URL
+VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+VITE_FINNHUB_API_KEY=YOUR_FINNHUB_API_KEY
+```
+
+---
+
+## 🎯 Future Improvements
+
+- AI Stock Prediction
+- Portfolio Analytics
+- Sentiment Analysis
+- Buy/Sell Simulator
+- Real-time WebSocket Updates
+- Dark & Light Theme
+- Email Notifications
+
+---
+
+## 👨‍💻 Author
+
+**Gundu Bhagat**
+
+- GitHub: https://github.com/gundubhagat64
+- LinkedIn: https://www.linkedin.com/in/gundubhagat2004/
+
+---
+
+## ⭐ Support
+
+If you like this project, please give it a ⭐ on GitHub.
